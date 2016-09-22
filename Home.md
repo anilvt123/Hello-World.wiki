@@ -6,4 +6,4 @@ This page contains startup information
 ## Header 2 
 ### Header 3
 
-< this is what we need to do >
+[[ this is what we need to do ]]
